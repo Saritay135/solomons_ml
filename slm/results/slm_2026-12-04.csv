@@ -1,0 +1,5 @@
+test,model,seed,setting,val_r2,test_r2,test_mae_min,slm_params,ms_per_row,device
+A,sentence-transformers/all-MiniLM-L6-v2 frozen + ridge,,alpha=0.01,0.6336,0.6248,8.66,22713216,4.7,mps
+B,sentence-transformers/all-MiniLM-L6-v2 frozen + ridge,,alpha=1,0.711,0.7085,7.59,22713216,4.5,mps
+C-quick (not a real score),sentence-transformers/all-MiniLM-L6-v2 fine-tuned,0,lr=5e-5 batch=32 best_epoch=1/1,-0.0143,0.0229,13.5,22713601,3.5,mps
+C,sentence-transformers/all-MiniLM-L6-v2 fine-tuned,0,lr=5e-5 batch=32 best_epoch=3/3,0.6793,0.6628,8.3,22713601,4.1,mps

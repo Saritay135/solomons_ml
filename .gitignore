@@ -1,0 +1,13 @@
+# Cached embeddings — 15 MB, regenerated on first run
+slm/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

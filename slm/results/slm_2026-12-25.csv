@@ -1,0 +1,2 @@
+test,model,seed,setting,val_r2,test_r2,test_mae_min,slm_params,ms_per_row,device
+B,sentence-transformers/all-MiniLM-L6-v2 frozen + ridge,,alpha=1,0.711,0.7085,7.59,22713216,6.2,mps
